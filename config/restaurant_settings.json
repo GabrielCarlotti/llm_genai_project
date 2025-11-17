@@ -1,0 +1,14 @@
+{
+  "average_duration_minutes": 120,
+  "buffer_time_minutes": 15,
+  "opening_hours": {
+    "lunch": {
+      "start": "11:30",
+      "end": "14:30"
+    },
+    "dinner": {
+      "start": "18:30",
+      "end": "23:00"
+    }
+  }
+}
